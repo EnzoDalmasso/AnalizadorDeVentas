@@ -1,0 +1,11 @@
+fecha,producto,categoria,cantidad,precio_unitario
+2026-11-01,Yerba 1kg,Almacen,3,4500.00
+2026-11-01,Gaseosa 2L,Bebidas,5,2800.50
+2026-11-02,Yerba 1kg,Almacen,2,4500.00
+2026-11-02,Fideos 500g,Almacen,6,1900.00
+2026-11-03,Gaseosa 2L,Bebidas,4,2800.50
+2026-11-03,Cerveza 1L,Bebidas,8,3200.00
+2026-11-04,Fideos 500g,Almacen,10,1900.00
+2026-11-04,Yerba 1kg,Almacen,1,4500.00
+2026-11-05,Cerveza 1L,Bebidas,6,3200.00
+2026-11-05,Galletitas,Almacen,12,1500.00
