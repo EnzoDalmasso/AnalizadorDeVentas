@@ -6,11 +6,21 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
-def obtener_conexion() -> psycopg.Connection:
+def obtener_conexion():
     return psycopg.connect(
         host=os.getenv("DB_HOST"),
         port=os.getenv("DB_PORT"),
         dbname=os.getenv("DB_NAME"),
         user=os.getenv("DB_USER"),
         password=os.getenv("DB_PASSWORD"),
+    )
+
+
+def obtener_conexion_lectura():
+    return psycopg.connect(
+        host=os.getenv("DB_HOST"),
+        port=os.getenv("DB_PORT"),
+        dbname=os.getenv("DB_NAME"),
+        user=os.getenv("DB_READONLY_USER"),
+        password=os.getenv("DB_READONLY_PASSWORD"),
     )
