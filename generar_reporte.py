@@ -27,7 +27,8 @@ def formatear_hoja_resumen(hoja, titulo_grafico: str) -> None:
 
     grafico = BarChart()
     grafico.title = titulo_grafico
-    grafico.y_axis.title = "Total ($)"
+    grafico.x_axis.delete = False
+    grafico.y_axis.delete = False
     datos = Reference(hoja, min_col=2, min_row=1, max_row=hoja.max_row)
     categorias = Reference(hoja, min_col=1, min_row=2, max_row=hoja.max_row)
     grafico.add_data(datos, titles_from_data=True)
