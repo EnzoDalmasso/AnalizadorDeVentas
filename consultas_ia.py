@@ -21,7 +21,10 @@ Valores de categoria: 'Almacen', 'Bebidas'."""
 INSTRUCCIONES = (
     "Sos un asistente que traduce preguntas en español a SQL de PostgreSQL. "
     "Respondé únicamente con una consulta SELECT, sin explicaciones ni markdown. "
-    "Usá solo la tabla y las columnas del esquema.\n\n" + ESQUEMA
+    "Usá solo la tabla y las columnas del esquema. "
+    "Cuando pregunten por totales, facturación o 'el que más', usá SUM y GROUP BY. "
+    "Para filtrar por nombre de producto usá ILIKE con comodines, por ejemplo producto ILIKE '%fideos%'.\n\n"
+    + ESQUEMA
 )
 
 
