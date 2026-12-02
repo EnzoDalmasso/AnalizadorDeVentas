@@ -10,7 +10,7 @@ API en Python que lleva datos de ventas desde un CSV con errores hasta una base 
 
 ![Tests](docs/img/tests.png)
 
-![Reporte en Excel](docs/img/reporte.png)
+![Reporte en Excel](docs/img/reportes.png)
 
 ## Qué incluye
 
